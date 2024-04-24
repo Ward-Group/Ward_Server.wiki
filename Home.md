@@ -49,7 +49,7 @@ Response Element에는 필드, 필드 유형, 필수 여부와 설명이 제공�
 ||[유저 정보 삭제]()|회원 탈퇴|||
 |신발(상품) 정보|[전체 상품 목록](https://github.com/Ward-Group/Ward_Server/wiki/%EC%A0%84%EC%B2%B4-%EC%83%81%ED%92%88-%EB%AA%A9%EB%A1%9D)|전체 목록을 조회||
 ||[오늘 마감 목록 ]()|오늘 마감되는 목록을 조회||
-||[상품 상세]()|개별 상품 상세 내용을 조회||
+||[상품 상세](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EC%A1%B0%ED%9A%8C)|개별 상품 상세 내용을 조회||
 ||[상품 등록](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EB%93%B1%EB%A1%9D)|상품 생성||
 ||[상품 수정](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EC%88%98%EC%A0%95)|상품 업데이트||
 ||[상품 삭제](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EC%82%AD%EC%A0%9C)|상품 삭제||
