@@ -47,13 +47,15 @@ Response Element에는 필드, 필드 유형, 필수 여부와 설명이 제공�
 |계정 관리|[로그인](https://github.com/Ward-Group/Ward_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)|소셜 로그인|완료||
 ||[회원가입](https://github.com/Ward-Group/Ward_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)|회원 가입|완료|
 ||[유저 정보 삭제]()|회원 탈퇴|||
-|신발(상품) 정보|[전체 상품 목록](https://github.com/Ward-Group/Ward_Server/wiki/%EC%A0%84%EC%B2%B4-%EC%83%81%ED%92%88-%EB%AA%A9%EB%A1%9D)|전체 목록을 조회|완료|
+|상품 정보|[전체 상품 목록](https://github.com/Ward-Group/Ward_Server/wiki/%EC%A0%84%EC%B2%B4-%EC%83%81%ED%92%88-%EB%AA%A9%EB%A1%9D)|전체 목록을 조회|완료|
 ||[오늘 마감 목록 ]()|오늘 마감되는 목록을 조회||
 ||[상품 상세](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EC%A1%B0%ED%9A%8C)|개별 상품 상세 내용을 조회|완료|
 ||[상품 등록](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EB%93%B1%EB%A1%9D)|상품 생성|완료|
 ||[상품 수정](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EC%88%98%EC%A0%95)|상품 업데이트|완료|
 ||[상품 삭제](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EC%82%AD%EC%A0%9C)|상품 삭제|완료|
 ||[추천 브랜드]()|추천 브랜드 목록||
+|발매|[발매 목록]()|발매 목록 조회||
+||[발매 상세 내역]()|발매 정보 조회||
 |응모|[관심 목록 ]()|관심 목록 조회||
 ||[응모 내역]()|응모 체크 했고 진행 중인 목록 조회||
 ||[당첨자 발표 내역]()|응모 체크 했고 발표 시간 지난 상품 조회||
