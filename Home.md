@@ -44,8 +44,8 @@ Response Element에는 필드, 필드 유형, 필수 여부와 설명이 제공�
 # API 리스트업
 |API종류|API명|설명|완료여부|
 |:---|:---|:---|:-:|
-|계정 관리|[로그인](https://github.com/Ward-Group/Ward_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)|소셜 로그인|||
-||[회원가입](https://github.com/Ward-Group/Ward_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)|회원 가입||
+|계정 관리|[로그인](https://github.com/Ward-Group/Ward_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)|소셜 로그인||완료|
+||[회원가입](https://github.com/Ward-Group/Ward_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)|회원 가입|완료|
 ||[유저 정보 삭제]()|회원 탈퇴|||
 |신발(상품) 정보|[전체 상품 목록](https://github.com/Ward-Group/Ward_Server/wiki/%EC%A0%84%EC%B2%B4-%EC%83%81%ED%92%88-%EB%AA%A9%EB%A1%9D)|전체 목록을 조회||
 ||[오늘 마감 목록 ]()|오늘 마감되는 목록을 조회||
