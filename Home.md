@@ -1,4 +1,26 @@
 # API 문서
+# API 리스트업
+|API종류|API명|설명|완료여부|
+|:---|:---|:---|:-:|
+|계정 관리|[로그인](https://github.com/Ward-Group/Ward_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)|소셜 로그인|완료||
+||[회원가입](https://github.com/Ward-Group/Ward_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)|회원 가입|완료|
+||[유저 정보 삭제]()|회원 탈퇴|||
+|상품 정보|[전체 상품 목록](https://github.com/Ward-Group/Ward_Server/wiki/%EC%A0%84%EC%B2%B4-%EC%83%81%ED%92%88-%EB%AA%A9%EB%A1%9D)|전체 목록을 조회|완료|
+||[오늘 마감 목록 ]()|오늘 마감되는 목록을 조회||
+||[상품 상세](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EC%A1%B0%ED%9A%8C)|개별 상품 상세 내용을 조회|완료|
+||[상품 등록](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EB%93%B1%EB%A1%9D)|상품 생성|완료|
+||[상품 수정](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EC%88%98%EC%A0%95)|상품 업데이트|완료|
+||[상품 삭제](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EC%82%AD%EC%A0%9C)|상품 삭제|완료|
+||[추천 브랜드]()|추천 브랜드 목록||
+|발매|[발매 목록]()|발매 목록 조회||
+||[발매 상세 내역]()|발매 정보 조회||
+|응모|[관심 목록 ]()|관심 목록 조회||
+||[응모 내역](https://github.com/Ward-Group/Ward_Server/wiki/%EC%9D%91%EB%AA%A8-%EB%82%B4%EC%97%AD-%EB%AA%A9%EB%A1%9D)|응모 체크 했고 진행 중인 목록 조회|링크만 연결 내용 수정 필요|
+||[당첨자 발표 내역]()|응모 체크 했고 발표 시간 지난 상품 조회||
+||[마감 내역]()|응모 체크 했고 구매 가능 기간도 지난 상품 조회?|||
+||[응모 자동 완성]()|구글폼 등 자동 완성 기능 |||
+
+---
 # 개요
 ## API 소개
 * **신발 응모 정보를 시작으로 하여 의류, 잡화 등으로 확장을 염두에 두고 있는 발매 정보 제공 서비스 개발을 위한 API 문서입니다.** 현재 신발, 의류 등의 발매 정보를 얻기 위해서 인스타그램이나 브랜드 공식 홈페이지, 커뮤니티 등에서 소모되는 시간이 많습니다. 이를 줄여주기 위한 서비스를 만들고자 합니다. 프로젝트는 직무 역량 강화를 위해 모여 시작하였으며 최종적으로는 출시와 운영까지 목표로 하고 있습니다.
@@ -39,28 +61,6 @@ Request Element는 해당 요청의 실제 메시지/내용이 해당됩니다. 
 1. Response Element
 Response Element에서는 API 요청에 대한 결과값을 확인할 수 있습니다. 요청한 API의 메서드에 따라 응답 형태는 달라질 수 있는데요. POST와 같이 값을 Body에 실어보낼 때는 해당 값이 잘 저장되었는지, 전달되었는지를 나타내는 성공여부를 나타내기도 하고, GET과 같이 특정 정보를 조회하거나 받아올 때는 값들을 코드로 확인할 수 있거나 자동적으로 다운로드 되기도 합니다.
 Response Element에는 필드, 필드 유형, 필수 여부와 설명이 제공되어야 합니다. 만약 개발자가 특정 고객 정보에서 이름과 고객의 메일 주소를 가져오고 싶은 경우라면, 이름과 메일 주소의 필드 이름이 각각 무엇인지 알아야겠죠?
-
----
-# API 리스트업
-|API종류|API명|설명|완료여부|
-|:---|:---|:---|:-:|
-|계정 관리|[로그인](https://github.com/Ward-Group/Ward_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)|소셜 로그인|완료||
-||[회원가입](https://github.com/Ward-Group/Ward_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)|회원 가입|완료|
-||[유저 정보 삭제]()|회원 탈퇴|||
-|상품 정보|[전체 상품 목록](https://github.com/Ward-Group/Ward_Server/wiki/%EC%A0%84%EC%B2%B4-%EC%83%81%ED%92%88-%EB%AA%A9%EB%A1%9D)|전체 목록을 조회|완료|
-||[오늘 마감 목록 ]()|오늘 마감되는 목록을 조회||
-||[상품 상세](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EC%A1%B0%ED%9A%8C)|개별 상품 상세 내용을 조회|완료|
-||[상품 등록](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EB%93%B1%EB%A1%9D)|상품 생성|완료|
-||[상품 수정](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EC%88%98%EC%A0%95)|상품 업데이트|완료|
-||[상품 삭제](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EC%82%AD%EC%A0%9C)|상품 삭제|완료|
-||[추천 브랜드]()|추천 브랜드 목록||
-|발매|[발매 목록]()|발매 목록 조회||
-||[발매 상세 내역]()|발매 정보 조회||
-|응모|[관심 목록 ]()|관심 목록 조회||
-||[응모 내역](https://github.com/Ward-Group/Ward_Server/wiki/%EC%9D%91%EB%AA%A8-%EB%82%B4%EC%97%AD-%EB%AA%A9%EB%A1%9D)|응모 체크 했고 진행 중인 목록 조회|링크만 연결 내용 수정 필요|
-||[당첨자 발표 내역]()|응모 체크 했고 발표 시간 지난 상품 조회||
-||[마감 내역]()|응모 체크 했고 구매 가능 기간도 지난 상품 조회?|||
-||[응모 자동 완성]()|구글폼 등 자동 완성 기능 |||
 
 ---
 # 참고
