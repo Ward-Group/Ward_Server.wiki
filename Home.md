@@ -13,7 +13,7 @@
 ||[상품 삭제](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EC%82%AD%EC%A0%9C)|상품 삭제|완료|
 ||[추천 브랜드](https://github.com/Ward-Group/Ward_Server/wiki/%EC%B6%94%EC%B2%9C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%AA%A9%EB%A1%9D)|추천 브랜드 목록|링크만 연결 내용 수정 필요|
 |발매|[발매 목록](https://github.com/Ward-Group/Ward_Server/wiki/%EB%B0%9C%EB%A7%A4-%EB%AA%A9%EB%A1%9D)|발매 목록 조회|링크만 연결 내용 수정 필요|
-||[발매 상세 내역]()|발매 정보 조회||
+||[발매 상세 내역](https://github.com/Ward-Group/Ward_Server/wiki/%EB%B0%9C%EB%A7%A4-%EC%83%81%EC%84%B8-%EB%82%B4%EC%97%AD)|발매 정보 조회|링크만 연결 내용 수정 필요|
 |응모|[관심 목록 ](https://github.com/Ward-Group/Ward_Server/wiki/%EA%B4%80%EC%8B%AC-%EB%AA%A9%EB%A1%9D)|관심 목록 조회|링크만 연결 내용 수정 필요|
 ||[응모 내역](https://github.com/Ward-Group/Ward_Server/wiki/%EC%9D%91%EB%AA%A8-%EB%82%B4%EC%97%AD-%EB%AA%A9%EB%A1%9D)|응모 체크 했고 진행 중인 목록 조회|링크만 연결 내용 수정 필요|
 ||[당첨자 발표 내역]()|응모 체크 했고 발표 시간 지난 상품 조회||
