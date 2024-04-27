@@ -6,7 +6,7 @@
 ||[회원가입](https://github.com/Ward-Group/Ward_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)|회원 가입|완료|
 ||[유저 정보 삭제]()|회원 탈퇴|||
 |상품 정보|[전체 상품 목록](https://github.com/Ward-Group/Ward_Server/wiki/%EC%A0%84%EC%B2%B4-%EC%83%81%ED%92%88-%EB%AA%A9%EB%A1%9D)|전체 목록을 조회|완료|
-||[오늘 마감 목록 ]()|오늘 마감되는 목록을 조회||
+||[오늘 마감 목록 ](https://github.com/Ward-Group/Ward_Server/wiki/%EC%98%A4%EB%8A%98-%EB%A7%88%EA%B0%90-%EB%AA%A9%EB%A1%9D)|오늘 마감되는 목록을 조회|링크만 연결 내용 수정 필요|
 ||[상품 상세](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EC%A1%B0%ED%9A%8C)|개별 상품 상세 내용을 조회|완료|
 ||[상품 등록](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EB%93%B1%EB%A1%9D)|상품 생성|완료|
 ||[상품 수정](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EC%88%98%EC%A0%95)|상품 업데이트|완료|
