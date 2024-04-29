@@ -13,6 +13,10 @@
 ||[상품 삭제](https://github.com/Ward-Group/Ward_Server/wiki/%EC%83%81%ED%92%88-%EC%82%AD%EC%A0%9C)|상품 삭제|완료|
 ||[추천 브랜드](https://github.com/Ward-Group/Ward_Server/wiki/%EC%B6%94%EC%B2%9C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%AA%A9%EB%A1%9D)|추천 브랜드 목록|링크만 연결 내용 수정 필요|
 |발매정보|[발매정보 목록](https://github.com/Ward-Group/Ward_Server/wiki/%EB%B0%9C%EB%A7%A4%EC%A0%95%EB%B3%B4-%EB%AA%A9%EB%A1%9D)|발매 목록 조회|완료|
+||[발매목록(조회순) 조회]()|조회순 발매 목록 조회||
+||[발매목록(오늘 등록) 조회]()|오늘 등록 발매 정보 조회||
+||[발매목록(공개 예정) 조회]()|공개 예정 발매 정보 조회||
+||[발매목록(발매 확정) 조회]()|발매 확정 발매 정보 조회||
 ||[발매정보 수정](https://github.com/Ward-Group/Ward_Server/wiki/%EB%B0%9C%EB%A7%A4%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)|발매정보 수정|완료|
 ||[발매정보 등록](https://github.com/Ward-Group/Ward_Server/wiki/%EB%B0%9C%EB%A7%A4%EC%A0%95%EB%B3%B4-%EB%93%B1%EB%A1%9D)|발매 정보 등록|완료|
 ||[발매정보 삭제](https://github.com/Ward-Group/Ward_Server/wiki/%EB%B0%9C%EB%A7%A4%EC%A0%95%EB%B3%B4-%EC%82%AD%EC%A0%9C)|발매 정보 삭제|완료|
